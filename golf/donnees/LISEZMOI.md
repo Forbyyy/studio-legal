@@ -1,8 +1,8 @@
-# Golfs de France — données de parcours pour Carton
+# Golfs de France — données de parcours pour Parline
 
-`parcours-fr.json.gz` : les golfs de France (contours, trous, greens, fairways, bunkers, eau), extraits d'OpenStreetMap et simplifiés pour l'app Carton. Mis à jour environ une fois par mois.
+`parcours-fr.json.gz` : les golfs de France (contours, trous, greens, fairways, bunkers, eau), extraits d'OpenStreetMap et simplifiés pour l'app Parline. Mis à jour environ une fois par mois.
 
-- Version du 21 novembre 2026 : 792 golfs, dont 483 avec leurs trous dessinés ; 8 382 trous ; 6 646 greens.
+- Version du 21 novembre 2026 (arbres ajoutés le 23 novembre) : 792 golfs, dont 483 avec leurs trous dessinés ; 8 382 trous ; 6 646 greens.
 - Format : JSON compressé en gzip. Les coordonnées des trous sont en mètres, relatives au centre du golf.
 
 ## Licence
