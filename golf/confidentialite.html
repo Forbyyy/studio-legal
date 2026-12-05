@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Carton — Politique de confidentialité / Privacy Policy</title>
+<title>Parline — Politique de confidentialité / Privacy Policy</title>
 <style>
   :root { color-scheme: light dark; }
   body { font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; }
@@ -13,34 +13,57 @@
 </style>
 </head>
 <body>
-<!-- Rédigée d'après le code de Carton 1.0 (2026-11-19). Email de support et éditeur renseignés le 2026-11-21 (config/studio.env). Si iCloud est activé avant la sortie, mettre à jour « Données stockées sur votre iPhone » (synchronisation par le compte iCloud de l'utilisateur, chiffrée par Apple). -->
+<!-- VERSION 1.0 AVEC GPS (option a de Julien, 2026-11-22), À PUBLIER PAR LE PILOTAGE À LA PLACE DE confidentialite.html LE JOUR DE L'ENVOI DE LA 1.0 À APPLE (l'examinateur la lit pendant la validation). Relue contre le code du 2026-11-22 : position pendant l'utilisation seulement, vue satellite de Plans pour les trous absents du plan (build 5, 2026-11-23), pas de distances ni de séance sur la montre, France embarquée, autres pays téléchargés à la demande, essai dans le trousseau. Si iCloud est activé avant la sortie, mettre à jour « Données stockées sur votre iPhone ». -->
 
-<h1>Carton — Politique de confidentialité</h1>
-<p class="muted">Dernière mise à jour : 21 novembre 2026</p>
+<h1>Parline — Politique de confidentialité</h1>
+<p class="muted">Version 1.0 — dernière mise à jour : 5 décembre 2026</p>
 
 <h2>En bref</h2>
-<p>Carton ne collecte, ne transmet et ne vend aucune donnée personnelle. L'app n'a pas de compte et ne se connecte à aucun serveur : vos parcours, vos cartes et votre index restent sur votre iPhone. Carton n'utilise ni la localisation, ni le micro, ni l'appareil photo, ni vos contacts. Il ne lit jamais vos photos.</p>
+<p>Parline ne collecte, ne transmet et ne vend aucune donnée personnelle. L'app n'a pas de compte : vos parcours, vos cartes, votre index et votre position restent sur votre iPhone (et sur votre Apple Watch). La seule connexion de l'app à un serveur qui n'est pas celui d'Apple sert à télécharger le plan public des golfs d'un pays (celui de la France est déjà dans l'app, et se met à jour au plus une fois par mois) ; elle n'envoie ni votre position ni aucun identifiant. (Les achats passent par l'App Store, chez Apple.)</p>
+<p>Parline n'utilise ni le micro, ni l'appareil photo, ni vos contacts. Il ne lit jamais vos photos.</p>
+
+<h2>Votre position</h2>
+<p>Avec votre accord (autorisation « Pendant l'utilisation de l'app » uniquement, jamais « Toujours »), Parline utilise la position de l'iPhone pour :</p>
+<ul>
+  <li>reconnaître le golf où vous êtes à l'ouverture de l'app, et vous proposer sa carte et votre historique sur ce golf (seulement si vous avez déjà donné l'autorisation : l'app ne la demande jamais à l'ouverture) ;</li>
+  <li>vous proposer le golf le plus proche quand vous ajoutez un parcours, si vous touchez « Proposer le golf le plus proche » ;</li>
+  <li>calculer, pendant que l'écran du trou est affiché, vos distances à l'avant, au centre et au fond du green, aux obstacles et au point que vous visez.</li>
+</ul>
+<p>Pendant la partie, l'app demande la position exacte ; si vous gardez la position approximative, elle reconnaît le golf mais n'affiche pas de distances. Ces calculs se font sur l'iPhone, à partir du plan des golfs déjà présent dans l'app. Votre position n'est ni enregistrée dans un historique, ni envoyée à qui que ce soit, ni à nous ni à un tiers. Parline ne suit pas votre position en arrière-plan : le suivi s'arrête quand vous quittez l'écran du trou ou l'app. Sans autorisation, tout le carnet de score fonctionne, sans les distances. Vous pouvez changer ce choix à tout moment dans Réglages › Confidentialité et sécurité › Service de localisation › Parline.</p>
+<p>Si un trou n'est pas encore dessiné sur le plan, l'app n'affiche pas de distances sur ce trou et ne vous demande rien : vous n'avez aucun green à placer.</p>
+
+<h2>Le fichier des golfs</h2>
+<p>Parline contient le plan public des golfs de France et du Maroc (contours des greens, fairways et obstacles, là où ils sont dessinés) et la liste de leurs golfs (nom, ville, position, nombre de trous et pars), d'après OpenStreetMap, licence ODbL. Le plan de la France se met à jour au plus une fois par mois : l'app télécharge alors le fichier en entier depuis <code>forbyyy.github.io</code>, un site hébergé par GitHub. Le même fichier est téléchargé par tous : la requête ne contient ni votre position, ni le golf où vous jouez, ni identifiant, ni aucune donnée de l'app. Comme pour toute page web, GitHub reçoit l'adresse IP de l'appareil (<a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement">déclaration de confidentialité de GitHub</a>) ; nous n'avons accès à aucun journal de ces téléchargements.</p>
+
+<h2>Vue satellite (Plans d'Apple)</h2>
+<p>Quand un trou n'est pas sur le plan du golf, la page du trou montre l'imagerie satellite de Plans, le service de cartes d'Apple (MapKit). Pour dessiner cette vue, l'iPhone demande à Apple les images de la zone affichée, c'est-à-dire autour de votre position et du trou ; Apple traite ces demandes selon sa propre politique (<a href="https://www.apple.com/legal/privacy/data/fr/apple-maps/">Plans et confidentialité</a>). Parline n'envoie à Apple aucune donnée de l'app, ne garde aucune image et n'affiche pas cette vue sans réseau. Cette vue ne vous demande rien : aucun green à toucher ni à placer.</p>
+
+<h2>« Demander mon golf »</h2>
+<p>Si votre golf n'est pas encore entièrement dessiné, « Demander mon golf » ouvre un e-mail prérempli dans votre app de messagerie, adressé à <a href="mailto:forbyydevapp@outlook.com">forbyydevapp@outlook.com</a>. Rien n'est envoyé tant que vous ne touchez pas « Envoyer » dans votre messagerie. Nous recevons alors ce que vous avez écrit et votre adresse e-mail, et nous ne nous en servons que pour dessiner ce golf et vous répondre. Sans app de messagerie, Parline affiche simplement l'adresse, que vous pouvez copier.</p>
 
 <h2>Données stockées sur votre iPhone</h2>
-<p>Les informations que vous saisissez dans l'app sont enregistrées uniquement sur votre iPhone (et, pour la partie en cours, sur votre Apple Watch si vous l'utilisez, voir plus bas) :</p>
+<p>Les informations que vous saisissez dans l'app sont enregistrées uniquement sur votre iPhone :</p>
 <ul>
   <li>vos parcours : nom, départs, par, index de coups et longueur des trous, SSS (course rating) et slope ;</li>
   <li>les joueurs que vous ajoutez à une partie : un nom (ou un surnom) et, si vous le saisissez, un index ;</li>
   <li>vos parties : date, parcours et départ, formule de jeu, scores trou par trou de chaque joueur, et, si vous les saisissez, vos putts et vos sorties de mise en jeu (fairway) ;</li>
   <li>les anciennes cartes que vous reprenez par leur score brut ajusté ;</li>
-  <li>vos réglages (votre nom, votre index connu, l'allocation par défaut).</li>
+  <li>le lien de chaque parcours au plan du golf ;</li>
+  <li>vos réglages (votre nom, votre index connu, l'allocation par défaut, le thème choisi) ;</li>
+  <li>le compteur des 10 trous offerts avec les distances, gardé dans le trousseau de l'iPhone, sans synchronisation : il ne contient que la liste des trous déjà comptés, et il reste dans le trousseau si vous supprimez l'app (pour que l'essai ne recommence pas).</li>
 </ul>
 <p>Votre index et vos statistiques sont calculés sur l'iPhone à partir de ces données. Cette version n'utilise pas iCloud : aucune copie de ces données n'existe ailleurs que sur votre iPhone et dans ses sauvegardes.</p>
 
 <h2>Apple Watch</h2>
-<p>Si vous utilisez l'app Apple Watch, l'iPhone lui envoie le trou en cours de la partie (parcours, trou, par, scores déjà saisis), et la montre renvoie à l'iPhone les scores et les putts que vous y saisissez. Ces échanges passent directement entre votre iPhone et votre montre jumelée, par le système d'Apple ; ils ne passent par aucun de nos serveurs. La montre ne conserve que la partie en cours reçue de l'iPhone, les saisies pas encore transmises et un numéro d'ordre des saisies ; supprimer l'app de la montre les efface.</p>
+<p>Si vous utilisez l'app Apple Watch, l'iPhone lui envoie le trou en cours de la partie (parcours, trou, par, scores déjà saisis), et la montre renvoie à l'iPhone les scores et les putts que vous y saisissez. Ces échanges passent directement entre votre iPhone et votre montre jumelée, par le système d'Apple ; ils ne passent par aucun de nos serveurs.</p>
+<p>La montre n'utilise pas la position dans cette version : les distances s'affichent sur l'iPhone.</p>
 
 <h2>Fichiers que vous partagez</h2>
 <p>L'export des parties (CSV), la carte d'index (PDF) et l'image d'une carte sont créés sur l'iPhone. Ils ne vont que là où vous choisissez de les envoyer, avec le menu de partage d'iOS.</p>
-<p><strong>Photos.</strong> Si vous touchez « Enregistrer l'image » dans le menu de partage, iOS vous demande l'autorisation d'<em>ajouter</em> des photos. Carton s'en sert uniquement pour ajouter l'image de la carte à votre photothèque. L'app ne peut ni voir, ni lire, ni modifier vos autres photos, et rien n'est envoyé ailleurs. Vous pouvez retirer cette autorisation à tout moment dans Réglages › Confidentialité et sécurité › Photos.</p>
+<p><strong>Photos.</strong> Si vous touchez « Enregistrer l'image » dans le menu de partage, iOS vous demande l'autorisation d'<em>ajouter</em> des photos. Parline s'en sert uniquement pour ajouter l'image de la carte à votre photothèque. L'app ne peut ni voir, ni lire, ni modifier vos autres photos, et rien n'est envoyé ailleurs. Vous pouvez retirer cette autorisation à tout moment dans Réglages › Confidentialité et sécurité › Photos.</p>
 
 <h2>Achats</h2>
-<p>L'achat du Carnet complet est traité par Apple. Nous ne recevons aucune information de paiement.</p>
+<p>L'achat du Carnet complet et l'abonnement Distances sont traités par Apple. Nous ne recevons aucune information de paiement ni d'identité ; l'app vérifie seulement auprès d'Apple que l'achat ou l'abonnement est actif. L'abonnement se gère et se résilie dans les réglages de votre compte App Store.</p>
 
 <h2>Statistiques et publicité</h2>
 <p>L'app ne contient aucun outil de suivi, aucune publicité et aucun service d'analyse tiers. Apple peut nous transmettre des statistiques anonymes et agrégées (nombre de téléchargements, plantages) si vous avez accepté de les partager avec les développeurs dans les réglages de votre iPhone.</p>
@@ -51,18 +74,19 @@
   <li>une partie : faites-la glisser vers la gauche dans l'onglet Parties, puis « Supprimer » ;</li>
   <li>un parcours : faites-le glisser vers la gauche dans l'onglet Parcours, puis « Supprimer » (les parties déjà jouées gardent leur copie du départ) ;</li>
   <li>un départ : ouvrez le parcours, puis le départ, puis « Supprimer » ;</li>
-  <li>tout, y compris les joueurs ajoutés : supprimez l'app de votre iPhone, ses données sont supprimées avec elle.</li>
+  <li>tout, y compris les joueurs ajoutés : supprimez l'app de votre iPhone, ses données sont supprimées avec elle (sauf le compteur des trous offerts, gardé dans le trousseau).</li>
 </ul>
+<p>Votre position n'est jamais gardée en historique.</p>
 <p>Elles peuvent subsister dans une ancienne sauvegarde de l'iPhone, que vous gérez dans Réglages &gt; [votre nom] &gt; iCloud.</p>
 
 <h2>Si vous nous écrivez</h2>
 <p>Le bouton « Contacter le support » de l'app prépare un email qui indique la version de l'app et celle d'iOS, pour nous aider à répondre. Vous pouvez les retirer avant l'envoi. Nous n'utilisons votre adresse que pour vous répondre.</p>
 
 <h2>Index</h2>
-<p>L'index affiché par Carton est calculé par l'app selon les règles publiées du World Handicap System. C'est une estimation personnelle, non officielle : l'index officiel reste celui de votre fédération. Carton n'est affiliée à aucune fédération ni à aucun organisme de golf, et ne leur transmet aucune donnée.</p>
+<p>L'index affiché par Parline est calculé par l'app selon les règles publiées du World Handicap System. C'est une estimation personnelle, non officielle : l'index officiel reste celui de votre fédération. Parline n'est affiliée à aucune fédération ni à aucun organisme de golf, et ne leur transmet aucune donnée.</p>
 
 <h2>Enfants</h2>
-<p>L'app ne collecte aucune donnée, y compris auprès des enfants.</p>
+<p>L'app ne collecte aucune donnée, y compris auprès des enfants, et la position n'est jamais transmise.</p>
 
 <h2>Contact</h2>
 <p>Pour toute question : <a href="mailto:forbyydevapp@outlook.com">forbyydevapp@outlook.com</a></p>
@@ -71,32 +95,55 @@
 
 <hr>
 
-<h1 lang="en">Carton — Privacy Policy</h1>
-<p class="muted">Last updated: November 21, 2026</p>
+<h1 lang="en">Parline — Privacy Policy</h1>
+<p class="muted">Version 1.0 — last updated: December 5, 2026</p>
 
 <h2>Summary</h2>
-<p>Carton does not collect, transmit or sell any personal data. The app has no account and does not connect to any server: your courses, your scorecards and your index stay on your iPhone. Carton does not use your location, microphone, camera or contacts. It never reads your photos.</p>
+<p>Parline does not collect, transmit or sell any personal data. The app has no account: your courses, your scorecards, your index and your location stay on your iPhone (and on your Apple Watch). The app's only connection to a server other than Apple's downloads the public map of a country's golf courses (France's is already in the app and is refreshed at most once a month); it sends neither your location nor any identifier. (Purchases go through the App Store, run by Apple.)</p>
+<p>Parline does not use your microphone, camera or contacts. It never reads your photos.</p>
+
+<h2>Your location</h2>
+<p>With your permission (“While Using the App” only, never “Always”), Parline uses the iPhone's location to:</p>
+<ul>
+  <li>recognize the golf course you are at when you open the app, and offer its scorecard and your history there (only if you have already given permission: the app never asks for it at launch);</li>
+  <li>suggest the nearest course when you add a course, if you tap “Suggest the nearest course”;</li>
+  <li>calculate, while the hole screen is shown, your distances to the front, center and back of the green, to hazards and to the point you aim at.</li>
+</ul>
+<p>During a round, the app asks for precise location; if you keep approximate location, it recognizes the course but shows no distances. These calculations happen on the iPhone, using the course maps already in the app. Your location is never stored in a history and never sent to anyone, neither to us nor to any third party. Parline does not track your location in the background: tracking stops when you leave the hole screen or the app. Without permission, the whole scorecard works, without distances. You can change this at any time in Settings › Privacy &amp; Security › Location Services › Parline.</p>
+<p>If a hole is not drawn on the map yet, the app shows no distances on that hole and asks nothing of you: you never have to place a green.</p>
+
+<h2>The golf course file</h2>
+<p>Parline includes the public map of golf courses in France and Morocco (outlines of greens, fairways and hazards, where they are drawn) and the list of their courses (name, town, position, number of holes and pars), from OpenStreetMap, ODbL license. France's map is refreshed at most once a month: the app then downloads the whole file from <code>forbyyy.github.io</code>, a site hosted by GitHub. Everyone downloads the same file: the request contains neither your location, nor the course you play, nor any identifier, nor any app data. As with any web page, GitHub receives the device's IP address (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>); we have no access to any log of these downloads.</p>
+
+<h2>Satellite view (Apple Maps)</h2>
+<p>When a hole is not in the course map, the hole page shows satellite imagery from Apple Maps (MapKit). To draw this view, the iPhone asks Apple for the images of the area on screen, that is around your position and the hole; Apple handles these requests under its own policy (<a href="https://www.apple.com/legal/privacy/data/en/apple-maps/">Apple Maps &amp; Privacy</a>). Parline sends Apple no data from the app, keeps no images and does not show this view offline. This view asks nothing of you: no green to tap or place.</p>
+
+<h2>“Request my course”</h2>
+<p>If your course is not fully drawn yet, “Request my course” opens a prefilled email in your mail app, addressed to <a href="mailto:forbyydevapp@outlook.com">forbyydevapp@outlook.com</a>. Nothing is sent until you tap Send in your mail app. We then receive what you wrote and your email address, and we use them only to draw that course and reply to you. Without a mail app, Parline simply shows the address, which you can copy.</p>
 
 <h2>Data stored on your iPhone</h2>
-<p>The information you enter in the app is stored only on your iPhone (and, for the round in progress, on your Apple Watch if you use it, see below):</p>
+<p>The information you enter in the app is stored only on your iPhone:</p>
 <ul>
   <li>your courses: name, tees, par, stroke index and length of each hole, Course Rating and Slope;</li>
   <li>the players you add to a round: a name (or nickname) and, if you enter one, an index;</li>
   <li>your rounds: date, course and tee, format, each player's hole-by-hole scores and, if you enter them, your putts and tee-shot results (fairway);</li>
   <li>the past scorecards you add by their adjusted gross score;</li>
-  <li>your settings (your name, your known index, the default allowance).</li>
+  <li>the link between each course and its course map;</li>
+  <li>your settings (your name, your known index, the default allowance, the chosen theme);</li>
+  <li>the counter of the 10 free holes with distances, kept in the iPhone keychain, without syncing: it only lists the holes already counted, and it stays in the keychain if you delete the app (so the trial does not start over).</li>
 </ul>
 <p>Your index and your statistics are calculated on the iPhone from this data. This version does not use iCloud: no copy of this data exists anywhere other than on your iPhone and in its backups.</p>
 
 <h2>Apple Watch</h2>
-<p>If you use the Apple Watch app, the iPhone sends it the current hole of the round (course, hole, par, scores already entered), and the watch sends back to the iPhone the scores and putts you enter on it. These exchanges go directly between your iPhone and your paired watch, through Apple's system; they never go through any server of ours. The watch only keeps the round in progress received from the iPhone, entries not yet sent and an entry sequence number; deleting the watch app erases them.</p>
+<p>If you use the Apple Watch app, the iPhone sends it the current hole of the round (course, hole, par, scores already entered), and the watch sends back to the iPhone the scores and putts you enter on it. These exchanges go directly between your iPhone and your paired watch, through Apple's system; they never go through any server of ours.</p>
+<p>The watch does not use location in this version: distances are shown on the iPhone.</p>
 
 <h2>Files you share</h2>
 <p>The rounds export (CSV), the index card (PDF) and scorecard images are created on the iPhone. They only go where you choose to send them, using the iOS share sheet.</p>
-<p><strong>Photos.</strong> If you tap “Save Image” in the share sheet, iOS asks your permission to <em>add</em> photos. Carton only uses it to add the scorecard image to your photo library. The app cannot see, read or change your other photos, and nothing is sent anywhere. You can withdraw this permission at any time in Settings › Privacy &amp; Security › Photos.</p>
+<p><strong>Photos.</strong> If you tap “Save Image” in the share sheet, iOS asks your permission to <em>add</em> photos. Parline only uses it to add the scorecard image to your photo library. The app cannot see, read or change your other photos, and nothing is sent anywhere. You can withdraw this permission at any time in Settings › Privacy &amp; Security › Photos.</p>
 
 <h2>Purchases</h2>
-<p>The Full Scorebook purchase is processed by Apple. We do not receive any payment information.</p>
+<p>The Full Scorebook purchase and the Distances subscription are processed by Apple. We receive no payment or identity information; the app only checks with Apple that the purchase or subscription is active. The subscription is managed and cancelled in your App Store account settings.</p>
 
 <h2>Analytics and advertising</h2>
 <p>The app contains no tracking, no advertising and no third-party analytics. Apple may share anonymous, aggregated statistics (downloads, crashes) with us if you chose to share them with app developers in your iPhone settings.</p>
@@ -107,18 +154,19 @@
   <li>a round: swipe it left in the Rounds tab, then "Delete";</li>
   <li>a course: swipe it left in the Courses tab, then "Delete" (rounds already played keep their copy of the tee);</li>
   <li>a tee: open the course, then the tee, then "Delete";</li>
-  <li>everything, including the players you added: delete the app from your iPhone, and its data is deleted with it.</li>
+  <li>everything, including the players you added: delete the app from your iPhone, and its data is deleted with it (except the free-hole counter, kept in the keychain).</li>
 </ul>
+<p>Your location is never kept in a history.</p>
 <p>It may remain in an older iPhone backup, which you manage in Settings &gt; [your name] &gt; iCloud.</p>
 
 <h2>If you contact us</h2>
 <p>The app's "Contact Support" button prepares an email that includes the app version and the iOS version, to help us answer. You can remove them before sending. We only use your address to reply to you.</p>
 
 <h2>Index</h2>
-<p>The index shown by Carton is calculated by the app according to the published rules of the World Handicap System. It is a personal, unofficial estimate: your official index remains the one from your golf association. Carton is not affiliated with any golf association or organization, and sends them no data.</p>
+<p>The index shown by Parline is calculated by the app according to the published rules of the World Handicap System. It is a personal, unofficial estimate: your official index remains the one from your golf association. Parline is not affiliated with any golf association or organization, and sends them no data.</p>
 
 <h2>Children</h2>
-<p>The app does not collect any data, including from children.</p>
+<p>The app does not collect any data, including from children, and location is never transmitted.</p>
 
 <h2>Contact</h2>
 <p>For any question: <a href="mailto:forbyydevapp@outlook.com">forbyydevapp@outlook.com</a></p>
